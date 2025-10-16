@@ -1,0 +1,10 @@
+{
+    "model": "Baseline CNN",
+    "test_accuracy": 0.6733333468437195,
+    "test_loss": 0.8951313495635986,
+    "precision": 0.6647100427279711,
+    "recall": 0.6733333333333333,
+    "f1_score": 0.6631531429171158,
+    "training_time": 1570.4639253616333,
+    "total_parameters": 3306826
+}

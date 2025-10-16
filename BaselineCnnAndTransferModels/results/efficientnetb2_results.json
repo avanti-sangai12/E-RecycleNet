@@ -1,0 +1,10 @@
+{
+    "model": "EfficientNetB2",
+    "test_accuracy": 0.9800000190734863,
+    "test_loss": 0.0655127465724945,
+    "precision": 0.9803151649981461,
+    "recall": 0.98,
+    "f1_score": 0.9797613859600377,
+    "training_time": 4200.59849691391,
+    "total_parameters": 8626947
+}

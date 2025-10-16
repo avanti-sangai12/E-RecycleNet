@@ -1,0 +1,10 @@
+model,Accuracy,test_loss,Precision,Recall,F1_Score,training_time,total_parameters,file_name,training_samples,augmentation_method,trainable_parameters,frozen_parameters,dataset,top3_accuracy,Training_Time_Sec,classes,confusion_matrix_image,Training_Time_Min,Model_Label
+EfficientNetB2,98.00000190734863,0.0655127465724945,98.03151649981461,98.0,97.97613859600376,4200.59849691391,8626947.0,efficientnetb2_results.json,,,,,,,,,,,efficientnetb2
+VGG16,94.9999988079071,0.17852282524108887,95.18475461217396,95.0,95.02087284688184,5346.955117225647,15114314.0,vgg_results.json,,,,,,,,,,,vgg
+DenseNet121,96.33333086967468,0.1751480996608734,96.40495391705069,96.33333333333334,96.30835031015044,577.4412221908569,7699274.0,densenet_results.json,,,,,,,,,,,densenet
+Baseline CNN,67.33333468437195,0.8951313495635986,66.4710042727971,67.33333333333333,66.31531429171159,1570.4639253616333,3306826.0,cnn_baseline_results.json,,,,,,,,,,,cnn_baseline
+InceptionV3,94.66666579246521,0.17159608006477356,94.92737415429295,94.66666666666667,94.58847615437163,4186.228897094727,22988842.0,inception_results.json,,,,,,,,,,,inception
+ResNet50,95.99999785423279,0.19531020522117615,96.29295898761973,96.0,95.97494909430218,798.704110622406,24773770.0,resnet_results.json,,,,,,,,,,,resnet
+Baseline CNN (GAN-Augmented),70.99999785423279,1.2233316898345947,70.96735220644139,71.0,70.55639247275826,697.2940130233765,3306826.0,cnn_baseline_gan_results.json,2720.0,GAN-augmented dataset,,,,,,,,,cnn_baseline_gan
+EfficientNetB2 (GAN-Augmented),42.33333468437195,1.613827109336853,38.05054967697283,42.333333333333336,38.943228875835295,14534.71153497696,,efficientnetb2_gan_results.json,2720.0,GAN-augmented dataset,3190626.0,4941217.0,,,,,,,efficientnetb2_gan
+Vision Transformer (Optimized for MX550),34.99999940395355,1.8378063440322876,35.166219525382196,35.0,31.560080329031358,,,vit_original_results.json,,,,,Original (modified-dataset),0.6866666674613953,699.5491325855255,"['Battery', 'Keyboard', 'Microwave', 'Mobile', 'Mouse', 'PCB', 'Player', 'Printer', 'Television', 'Washing Machine']",results/plots/vit_confusion_matrix.png,11.659152209758759,vit_original

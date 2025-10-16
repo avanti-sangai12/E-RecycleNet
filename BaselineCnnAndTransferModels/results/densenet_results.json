@@ -1,0 +1,10 @@
+{
+    "model": "DenseNet121",
+    "test_accuracy": 0.9633333086967468,
+    "test_loss": 0.1751480996608734,
+    "precision": 0.9640495391705068,
+    "recall": 0.9633333333333334,
+    "f1_score": 0.9630835031015045,
+    "training_time": 577.4412221908569,
+    "total_parameters": 7699274
+}

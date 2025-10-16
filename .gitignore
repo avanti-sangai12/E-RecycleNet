@@ -1,0 +1,46 @@
+dataset
+TestImages
+GANModels
+TestImages
+ViT
+.env
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / IDE
+.vscode/
+
+# Test / cache
+.pytest_cache/
+
+# Logs and outputs
+logs/
+*.log
+outputs/
+checkpoints/
+
+# Streamlit config
+.streamlit/
+
+# Model artifacts
+bestmodel/
+models/
+model_weights/
+*.h5
+*.pt
+
+# Misc
+node_modules/
+.DS_Store
+*.sqlite3
+coverage/
+coverage.xml

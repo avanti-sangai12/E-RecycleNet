@@ -1,0 +1,95 @@
+
+
+{
+  "Battery": {
+    "hazard_level": "High",
+    "impact": "Batteries contain heavy metals like lead, cadmium, and mercury which pollute soil and water.",
+    "RRR": [
+      "Reduce battery waste by using rechargeable ones.",
+      "Return used batteries to certified e-waste recyclers.",
+      "Recycle properly to recover lithium and nickel."
+    ]
+  },
+  "Keyboard": {
+    "hazard_level": "Low",
+    "impact": "Plastic and small metal parts can be recycled but improper disposal leads to landfill waste.",
+    "RRR": [
+      "Reuse keyboards in educational labs or NGOs.",
+      "Recycle plastic and circuit boards separately.",
+      "Reduce e-waste by maintaining devices longer."
+    ]
+  },
+  "Microwave": {
+    "hazard_level": "Medium",
+    "impact": "Contains metals, glass, and electronic boards that release toxic fumes if incinerated.",
+    "RRR": [
+      "Repair before replacing.",
+      "Remove glass and metal parts for recycling.",
+      "Donate working appliances instead of discarding."
+    ]
+  },
+  "Mobile": {
+    "hazard_level": "High",
+    "impact": "Contains hazardous chemicals and precious metals; unsafe disposal harms environment and health.",
+    "RRR": [
+      "Reduce upgrades; use phones longer.",
+      "Reuse older models through resale or donation.",
+      "Recycle through authorized collection centers."
+    ]
+  },
+  "Mouse": {
+    "hazard_level": "Low",
+    "impact": "Mostly plastic but can be recycled easily; contributes to non-biodegradable waste.",
+    "RRR": [
+      "Donate working peripherals to schools.",
+      "Disassemble and recycle plastic/metal parts.",
+      "Opt for durable, rechargeable devices."
+    ]
+  },
+  "Printer": {
+    "hazard_level": "Medium",
+    "impact": "Contains plastic, toner, and circuitry; improper disposal releases microplastics.",
+    "RRR": [
+      "Reuse cartridges by refilling instead of discarding.",
+      "Recycle parts through OEM programs.",
+      "Donate functioning printers."
+    ]
+  },
+  "Speaker": {
+    "hazard_level": "Low",
+    "impact": "Metal and magnet parts are recyclable; plastic casing adds to landfill waste.",
+    "RRR": [
+      "Reuse old speakers by connecting to other devices.",
+      "Recycle magnets and wiring components.",
+      "Repair rather than replace minor faults."
+    ]
+  },
+  "Switch": {
+    "hazard_level": "Medium",
+    "impact": "Contains plastics and copper parts; non-recyclable plastics increase environmental burden.",
+    "RRR": [
+      "Reuse in low-power projects.",
+      "Recycle copper components responsibly.",
+      "Reduce by switching to energy-efficient designs."
+    ]
+  },
+  "Television": {
+    "hazard_level": "High",
+    "impact": "Contains leaded glass, mercury, and circuit boards — highly toxic when landfilled.",
+    "RRR": [
+      "Return old TVs to e-waste recyclers.",
+      "Reuse functional displays for projects or signage.",
+      "Recycle metals and plastics separately."
+    ]
+  },
+  "WashingMachine": {
+    "hazard_level": "Medium",
+    "impact": "Large appliances use metals and plastic; dumping causes heavy metal leaching.",
+    "RRR": [
+      "Repair before replacement.",
+      "Reuse drums as storage or planters.",
+      "Recycle motor and metal frame."
+    ]
+  }
+}
+

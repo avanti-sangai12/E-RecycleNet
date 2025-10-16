@@ -1,0 +1,10 @@
+{
+    "model": "VGG16",
+    "test_accuracy": 0.949999988079071,
+    "test_loss": 0.17852282524108887,
+    "precision": 0.9518475461217396,
+    "recall": 0.95,
+    "f1_score": 0.9502087284688184,
+    "training_time": 5346.955117225647,
+    "total_parameters": 15114314
+}

@@ -1,0 +1,10 @@
+{
+    "model": "InceptionV3",
+    "test_accuracy": 0.9466666579246521,
+    "test_loss": 0.17159608006477356,
+    "precision": 0.9492737415429295,
+    "recall": 0.9466666666666667,
+    "f1_score": 0.9458847615437164,
+    "training_time": 4186.228897094727,
+    "total_parameters": 22988842
+}
