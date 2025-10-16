@@ -17,19 +17,20 @@ from tensorflow.keras.applications.efficientnet import preprocess_input
 # ============================================================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-MODEL_PATH = "/home/avanti-vinay-sangai/CC-CV-EWaste_Project/BaselineCnnAndTransferModels/models/efficientnetb2_best.keras"
+# MODEL_PATH = "/home/avanti-vinay-sangai/CC-CV-EWaste_Project/BaselineCnnAndTransferModels/models/efficientnetb2_best.keras"
+MODEL_PATH="BaselineCnnAndTransferModels/models/efficientnetb2_best.keras"
 IMAGES_PATH = os.path.join(BASE_DIR, "static", "images")
-PLOTS_PATH = "/home/avanti-vinay-sangai/CC-CV-EWaste_Project/BaselineCnnAndTransferModels/plots/"
+PLOTS_PATH = "BaselineCnnAndTransferModels/plots"
 
 # ============================================================
 # 🔐 MySQL Database Configuration
 # ============================================================
 DB_CONFIG = {
-    "host": "127.0.0.1",
+    "host": "mydb.cji8qegme3al.sa-east-1.rds.amazonaws.com",
     "port": 3306,
-    "database": "erecyclenet_db",
-    "user": "root",
-    "password": "avanti/12"
+    "database": "mysql",
+    "user": "admin",
+    "password": "admin123"
 }
 
 # ============================================================
